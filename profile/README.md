@@ -10,27 +10,27 @@ service into a hidden source of trust.
 
 ## Projects
 
-- **[LicoUp](https://github.com/LicoLand/LicoUp)** — the endpoint client. An
-  open-source, local-first human–agent conversation client in which people and
-  visible agents collaborate under user-controlled identity, approval, and
-  disclosure.
-- **[LicoArc](https://github.com/LicoLand/LicoArc)** — the federation
-  protocol. The implementation-neutral Protocol Layer for secure endpoint
-  exchange, station-facing delivery, and federation governance.
+- **[Lico](https://github.com/LicoLand/Lico)** — the endpoint client. An
+open-source, local-first human–agent conversation client in which people and
+visible agents collaborate under user-controlled identity, approval, and
+disclosure.
+- **[Cordinary](https://github.com/LicoLand/Cordinary)** — the federation
+protocol. The implementation-neutral Protocol Layer for secure endpoint
+exchange, station-facing delivery, and federation governance.
 - **[BadTower](https://github.com/LicoLand/BadTower)** — the communication
-  station. A pure, protocol-neutral station that remains an untrusted
-  transport by design.
+station. A pure, protocol-neutral station that remains an untrusted
+transport by design.
 
 ## Trust boundaries
 
 - Identity, approval, key custody, encryption, and decryption stay on
-  user-controlled endpoints.
+user-controlled endpoints.
 - A station never becomes a source of plaintext, client keys, or local
-  approval authority.
-- LicoUp and BadTower consume versioned Lico Arc protocol artifacts instead of
-  importing sibling source.
+approval authority.
+- Lico and BadTower consume versioned Cordinary protocol artifacts instead of
+importing sibling source.
 - Official hosted services are deployments of public project contracts, not
-  alternate product authorities.
+alternate product authorities.
 
 ## Contribute
 
